@@ -1,5 +1,5 @@
 from flask import Flask, request, jsonify
-from ecg_model_call import ECG_model  # Assuming this is your custom module
+from ecg_model_call import ECG_model 
 import os
 import uuid
 import time
@@ -9,7 +9,7 @@ from logging.handlers import RotatingFileHandler
 app = Flask(__name__)
 
 # Make Upload directory if it already does not exist
-UPLOAD_FOLDER = '/home/piyush24/Desktop/Flask_App/ECG_Flask/upload'
+UPLOAD_FOLDER = 'path-to-upload-folder'
 if not os.path.exists(UPLOAD_FOLDER):
     os.makedirs(UPLOAD_FOLDER)
 
