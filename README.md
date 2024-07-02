@@ -21,8 +21,8 @@ This repository contains the server-side application for processing ECG images r
 ### Steps
 1. Clone the repository:
    ```sh
-   git clone https://github.com/yourusername/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/Piyush240604/ECG-Tagging-Server-Application
+   cd ECG-Tagging-Server-Application
    ```
 
 2. Set up a virtual environment:
