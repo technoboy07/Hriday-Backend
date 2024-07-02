@@ -1,7 +1,3 @@
-Here's a README file for your GitHub repository:
-
----
-
 # ECG Image Processing Server
 
 This repository contains the server-side application for processing ECG images received from an Android app. The server is set up with Apache, uses Flask for handling requests, and processes the images with a custom machine learning model.
