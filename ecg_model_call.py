@@ -8,8 +8,8 @@ import numpy as np
 def ECG_model(file_path):
 
     # Set up the paths to the data
-    healthy_path = "/home/piyush24/Desktop/Flask_App/ECG_Flask/dataset/HEXES2"
-    unhealthy_path = "/home/piyush24/Desktop/Flask_App/ECG_Flask/dataset/abnormal_ECG_png"
+    healthy_path = "path-to-normal-ECG-images-directory"
+    unhealthy_path = "path-to-abnormal-ECG-images-directory"
 
     # Get the list of files in each folder
     healthy_files = os.listdir(healthy_path)
@@ -33,7 +33,7 @@ def ECG_model(file_path):
         train_labels.append(1)
 
     # Load the model
-    svm = joblib.load('/home/piyush24/Desktop/Flask_App/ECG_Flask/ECG_svm.pkl')
+    svm = joblib.load('path-to-ECG_svm.pkl')
     print(svm)
 
     # Load the image to be predicted from upload folder
